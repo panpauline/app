@@ -363,3 +363,8 @@
 - [Percorsi abilitanti docenti 2026/27, le università preparano ...](https://www.ascuolaoggi.com/post/percorsi-abilitanti-docenti-2026-2027-quarto-ciclo-universita-requisiti-di-accesso-e-novita) _(tutor abilitanti)_
   - Le informazioni pubblicate consentono quindi di orientarsi tra le offerte in preparazione. Posti richiesti e classi di concorso proposte dagli atenei dovranno trovare conferma nelle autorizzazioni, alle quali seguiranno i bandi con requisiti, scadenze e modalità di presentazione delle domande.
 
+## Ricerca del 2026-12-01 23:20 UTC
+
+- [Avviso di selezione, per titoli e colloquio, per lo ...](https://www.uninsubria.it/bandi-e-concorsi/avviso-di-selezione-titoli-e-colloquio-lo-svolgimento-di-compiti-di-tutor) _(tutor abilitanti)_
+  - 1 day ago · Avviso di selezione, per titoli e colloquio, per lo svolgimento di compiti di Tutor Coordinatori nell’ambito del percorso di formazione iniziale dei docenti (codice bando TUTC03)
+

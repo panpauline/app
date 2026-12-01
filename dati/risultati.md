@@ -1173,3 +1173,8 @@
 - 📍 Pisa — [Avviso pubblico di selezione Esperti per le attività di ...](https://www.itcattaneo.edu.it/2026/10/17/avviso-pubblico-di-selezione-per-la-costituzione-degli-elenchi-di-esperti-per-le-attivita-di-formazione-di-cui-al-d-m-n-219-2025)
   - Oct 17, 2026 · Avviso pubblico di selezione Esperti per le attività di formazione di cui al D.M. n. 219/2025
 
+## Ricerca del 2026-12-01 23:18 UTC
+
+- 📍 Massa-Carrara — [Circolare n° 157 - Avviso di selezione n° 2 esperti n° 2 ...](https://www.ebarsanti.edu.it/circolare/circolare-n-157-avviso-di-selezione-n-2-esperti-n-2-tutor-interno-pon-formazione-docenti-gest)
+  - Nov 5, 2026 · Avviso di selezione n° 2 esperti n° 2 tutor interno PON FORMAZIONE DOCENTI - Gestione gruppo classe con comportamenti problema da Claudio Personale amministrativo
+
