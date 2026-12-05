@@ -368,3 +368,14 @@
 - [Avviso di selezione, per titoli e colloquio, per lo ...](https://www.uninsubria.it/bandi-e-concorsi/avviso-di-selezione-titoli-e-colloquio-lo-svolgimento-di-compiti-di-tutor) _(tutor abilitanti)_
   - 1 day ago · Avviso di selezione, per titoli e colloquio, per lo svolgimento di compiti di Tutor Coordinatori nell’ambito del percorso di formazione iniziale dei docenti (codice bando TUTC03)
 
+## Ricerca del 2026-12-05 13:56 UTC
+
+- [BANDO DI ATTIVAZIONE DEI PERCORSI DI FORMAZIONE INIZIALE ...](https://www.univr.it/it/i-nostri-servizi/avvisi/-/avviso-servizio/2638) _(tutor abilitanti)_
+  - 3 days ago · Si pubblica in allegato il bando dei percorsi di formazione iniziale docenti 60 e 30 cfu 2026/2027 di cui si raccomanda la lettura. Le preiscrizioni sono aperte dal 2 dicembre al 20 dicembre 2026
+- [Percorsi abilitanti 30, 36, 60 CFU | Università Cattolica del ...](https://www.unicatt.it/uc/scuola-formazione-iniziale-e-avanzata-percorsi-abilitanti-30-60-cfu) _(tutor abilitanti)_
+  - Nov 27, 2026 · PERCORSI DI FORMAZIONE PER IL CONSEGUIMENTO DELL’ABILITAZIONE ALL’INSEGNAMENTO - (60 CFU – 30 CFU – 36 CFU) Avviso del 27 novembre 2026 È stato pubblicato il decreto di attivazione del IV ciclo. Riportiamo nel link sottostante i posti autorizzati per il nostro Ateneo.
+- [Course for acquiring 60 CFU (university credits) for teaching ...](https://portale.units.it/en/studiare/post-lauream/formazione-insegnanti/60cfu) _(tutor abilitanti)_
+  - 3 days ago · Il percorso 30 CFU art. 13 del DPCM 4 agosto 2023 è riservato a coloro che sono già in possesso di abilitazione su una classe di concorso o su un altro grado di istruzione nonché coloro che sono in possesso della specializzazione sul sostegno e intendono conseguire una seconda abilitazione.
+- [Percorsi universitari di formazione iniziale e abilitazione ...](https://formazioneinsegnanti.unitn.it/1627/percorsi-universitari-di-formazione-iniziale-e-abilitazione-dei-docenti-delle-scuole-secondarie) _(tutor abilitanti)_
+  - È pubblicato il BANDO DI AMMISSIONE al IV ciclo dei Percorsi formativi abilitanti da 60 CFU e da 30 CFU (DPCM 4 agosto 2023, Allegati 1 e 2) per l’a.a. 2026/2027.
+
