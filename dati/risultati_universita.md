@@ -379,3 +379,10 @@
 - [Percorsi universitari di formazione iniziale e abilitazione ...](https://formazioneinsegnanti.unitn.it/1627/percorsi-universitari-di-formazione-iniziale-e-abilitazione-dei-docenti-delle-scuole-secondarie) _(tutor abilitanti)_
   - È pubblicato il BANDO DI AMMISSIONE al IV ciclo dei Percorsi formativi abilitanti da 60 CFU e da 30 CFU (DPCM 4 agosto 2023, Allegati 1 e 2) per l’a.a. 2026/2027.
 
+## Ricerca del 2026-12-09 18:35 UTC
+
+- [Docenti a tempo determinato/Incarichi a contratto ...](https://www.unime.it/taxonomy/term/864) _(tutor abilitanti)_
+  - Nov 20, 2026 · Per i requisiti, le modalità di partecipazione e la documentazione richiesta, consultare il bando integrale allegato. Percorsi di formazione iniziale dei docenti attivati ai sensi del D.P.C.M. 4 agosto 2023.
+- [UNIVERSITA’ LINK CAMPUS UNIVERSITY: CORSI ABILITANTI DA 60/36 ...](https://www.flpscuolafoggia.it/universita-link-campus-university-corsi-abilitanti-da-60-36-39-cfu-iscrizioni-e-consulenza-presso-il-polo-di-studio-link-campus-focse-foggia) _(tutor abilitanti)_
+  - Nov 27, 2026 · Il bando prevede selezione per titoli relative ai percorsi universitari di formazione iniziale e abilitazione dei docenti di posto comune (compresi gli insegnanti tecnico-pratici) per le scuole secondarie di primo e secondo grado, ai sensi del DPCM 4 agosto 2023.
+
