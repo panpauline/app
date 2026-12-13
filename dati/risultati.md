@@ -1178,3 +1178,8 @@
 - 📍 Massa-Carrara — [Circolare n° 157 - Avviso di selezione n° 2 esperti n° 2 ...](https://www.ebarsanti.edu.it/circolare/circolare-n-157-avviso-di-selezione-n-2-esperti-n-2-tutor-interno-pon-formazione-docenti-gest)
   - Nov 5, 2026 · Avviso di selezione n° 2 esperti n° 2 tutor interno PON FORMAZIONE DOCENTI - Gestione gruppo classe con comportamenti problema da Claudio Personale amministrativo
 
+## Ricerca del 2026-12-13 19:36 UTC
+
+- 📍 Firenze — [AVVISO DI SELEZIONE ESPERTI E TUTOR PER REALIZZAZIONE MODULI ...](https://www.scuolascarperiasanpiero.edu.it/2026/11/18/avviso-di-selezione-esperti-e-tutor-per-realizzazione-moduli-pn-formazione-docenti)
+  - Nov 18, 2026 · Si pubblica l’Avviso di selezione prot. n. 9004 rivolto prioritariamente al personale interno ed in subordine al personale esterno per la realizzazione di n. 2 moduli previsti dal PN Formazione docenti.
+
