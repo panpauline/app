@@ -386,3 +386,12 @@
 - [UNIVERSITA’ LINK CAMPUS UNIVERSITY: CORSI ABILITANTI DA 60/36 ...](https://www.flpscuolafoggia.it/universita-link-campus-university-corsi-abilitanti-da-60-36-39-cfu-iscrizioni-e-consulenza-presso-il-polo-di-studio-link-campus-focse-foggia) _(tutor abilitanti)_
   - Nov 27, 2026 · Il bando prevede selezione per titoli relative ai percorsi universitari di formazione iniziale e abilitazione dei docenti di posto comune (compresi gli insegnanti tecnico-pratici) per le scuole secondarie di primo e secondo grado, ai sensi del DPCM 4 agosto 2023.
 
+## Ricerca del 2026-12-17 11:21 UTC
+
+- [DD n. 281 del 23-11-2026 Bando n. 1 per il conferimento di ...](https://www.studiumanistici.unisalento.it/-/dd-n-281-del-23-11-2026-bando-n-1-per-il-conferimento-di-incarichi-di-insegnamento-mediante-affidamenti-o-mediante-contratti-di-diritto-privato-per-i-) _(docenza)_
+  - Nov 23, 2026 · DD n. 281 del 23-11-2026 Bando n. 1 per il conferimento di incarichi di insegnamento mediante affidamenti o mediante contratti di diritto privato per i Corsi di Studio del Dipartimento di STUDI UMANISTICI - a.a. 2026/2027 – Insegnamenti II semestre.
+- [Formazione iniziale docenti 2026/2027: aperte le iscrizioni ...](https://www.unidarc.it/formazione-iniziale-docenti-2026-2027-aperte-le-iscrizioni-ai-percorsi-abilitanti-da-60-e-30-cfu) _(tutor abilitanti)_
+  - Dec 4, 2026 · 15 classi di concorso in 9 regioni. Domande entro le ore 15:00 del 14 dicembre 2026. L’Università per Stranieri “Dante Alighieri” di Reggio Calabria ha pubblicato il bando per l’accesso ai percorsi di formazione iniziale dei docenti delle scuole secondarie di primo e secondo grado per l’a.a. 2026/2027 (D.R. n. 33 del 4 dicembre 2026),...
+- [Avviso di selezione per il conferimento di 1 incarico di ...](https://www.unibg.it/bandi/avviso-selezione-conferimento-1-incarico-coordinatore-dei-tutor-tecnici-nellambito-dei) _(tutor abilitanti)_
+  - Dec 4, 2026 · Avviso di selezione per il conferimento di 1 incarico di coordinatore dei tutor tecnici nell’ambito dei percorsi di formazione iniziale insegnanti 2026-2027
+
